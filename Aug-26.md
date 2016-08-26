@@ -21,3 +21,9 @@ Know your source, only the last 2 things before the `/` in the URL matter. Use c
 * type `print "Hello"` [enter]
 * type `1 + 1` [enter]
 * type `quit()` to exit
+
+## Assignment
+
+In your "k" folder create a file assignment02.py
+
+Use what you've learned to write some python that calculates *something*
