@@ -1,4 +1,4 @@
-# Common Shell Commands
+## Common Shell Commands
 
 Shell commands are like `command -switch argument`
 
@@ -22,3 +22,11 @@ Absolute paths start with `/` relative start with '.'
 `..` is the directory *up* one level higher
 
 If you don't say one or the other `./` is assumed.
+
+## Python
+
+* How to print text back to the terminal
+* How to add comments to code
+
+[LPTHW 1](https://learnpythonthehardway.org/book/ex1.html)
+[LPTHW 2](https://learnpythonthehardway.org/book/ex2.html)
