@@ -25,8 +25,6 @@ If you don't say one or the other `./` is assumed.
 
 ## Python
 
-* How to print text back to the terminal
-* How to add comments to code
+* How to print text back to the terminal [LPTHW 1](https://learnpythonthehardway.org/book/ex1.html)
+* How to add comments to code [LPTHW 2](https://learnpythonthehardway.org/book/ex2.html)
 
-[LPTHW 1](https://learnpythonthehardway.org/book/ex1.html)
-[LPTHW 2](https://learnpythonthehardway.org/book/ex2.html)
