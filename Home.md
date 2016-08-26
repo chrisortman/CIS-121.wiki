@@ -6,7 +6,7 @@ Welcome to the CIS-121 wiki!
 * http://learnpythonthehardway.org/book
 * https://c9.io
 
-[[Aug 23]|aug-23]]
+[[Aug 23|aug-23]]
 
 [[Aug 25|aug-25]]
 
