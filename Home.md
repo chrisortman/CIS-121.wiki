@@ -5,3 +5,95 @@ Welcome to the CIS-121 wiki!
 * https://stackoverflow.com
 * http://learnpythonthehardway.org/book
 * https://c9.io
+
+[[Aug 23]|aug-23]]
+[[Aug 25|aug-25]]
+[[Aug 26|aug-26]]
+
+Aug 30
+
+Sep 1
+
+Sep 2
+
+Sep 6
+
+Sep 8
+
+Sep 9
+
+Sep 13
+
+Sep 15
+
+Sep 16
+
+Sep 20
+
+Sep 22
+
+Sep 23
+
+Sep 27
+
+Sep 29
+
+Sep 30
+
+Oct 4
+
+Oct 6
+
+Oct 7
+
+Oct 11
+
+Oct 13
+
+Oct 14
+
+Oct 18 ( Mid-term )
+
+Oct 20
+
+Oct 21
+
+Oct 25
+
+Oct 27
+
+Oct 28
+
+Nov 1
+
+Nov 3
+
+Nov 4
+
+Nov 8
+
+Nov 10
+
+Nov 11
+
+Nov 15
+
+Nov 17
+
+Nov 18
+
+Nov 29
+
+Dec 1
+
+Dec 2
+
+Dec 6
+
+Dec 8
+
+Dec 9 (Finals)
+
+Dec 13 (Finals)
+
+Dec 15 (Finals)
