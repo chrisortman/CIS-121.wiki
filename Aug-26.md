@@ -9,11 +9,10 @@
 Know your source, only the last 2 things before the `/` in the URL matter. Use copy and paste
 
 
-## Python Math and Variables
+## Python Math
 
 * [LPTHW 3](https://learnpythonthehardway.org/book/ex3.html)
-* [LPTHW 4](https://learnpythonthehardway.org/book/ex4.html)
-* [LPTHW 5](https://learnpythonthehardway.org/book/ex5.html)
+
 
 ## Python REPL
 
