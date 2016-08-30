@@ -8,3 +8,5 @@
 
 ## Python Variables
 
+* [LPTHW 4](https://learnpythonthehardway.org/book/ex4.html)
+* [LPTHW 5](https://learnpythonthehardway.org/book/ex5.html)
