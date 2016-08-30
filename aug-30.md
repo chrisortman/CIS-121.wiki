@@ -10,5 +10,5 @@
 
 ## Python Variables
 
-* [LPTHW 4](https://learnpythonthehardway.org/book/ex4.html)
-* [LPTHW 5](https://learnpythonthehardway.org/book/ex5.html)
+* [LPTHW 4 - Variables](https://learnpythonthehardway.org/book/ex4.html)
+* [LPTHW 5 - Variables with format strings](https://learnpythonthehardway.org/book/ex5.html)
