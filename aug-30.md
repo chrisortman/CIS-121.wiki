@@ -1,6 +1,7 @@
 ## Sharing code
 
-* Review basic shell commands
+* Review basic shell commands -> `pwd`,`cd`, `ls`, `man`, `touch`, `rm`, `cp`, `mv`
+* Review basic operators -> `+`, `-`, `*`, `/`, `%`, `<`, `>`, `<=`, `>=`
 * Brief intro to vi
 * `git add .` -> Tell git which changes you want. The `.` means all 
 * `git commit`-> Record your changes in git
