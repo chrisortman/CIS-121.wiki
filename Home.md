@@ -14,7 +14,7 @@ Welcome to the CIS-121 wiki!
 
 [[Aug 30|aug-30]]
 
-Sep 1
+[[Sep 1|sep-1]]
 
 Sep 2
 
