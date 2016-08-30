@@ -1,3 +1,7 @@
+## Announcements
+
+* CCA Computer Club
+
 ## Sharing code
 
 * Review basic shell commands -> `pwd`,`cd`, `ls`, `man`, `touch`, `rm`, `cp`, `mv`
