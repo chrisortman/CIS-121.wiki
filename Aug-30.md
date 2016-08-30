@@ -1,6 +1,6 @@
 ## Announcements
 
-* CCA Computer Club [http://ccaprogramming.org]
+* CCA Computer Club http://ccaprogramming.org
 * App-A-Thon September 24, Congressional App Challenge, Cedar Rapids?
 
 ## Sharing code
