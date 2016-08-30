@@ -5,6 +5,7 @@
 * `git add .` -> Tell git which changes you want. The `.` means all 
 * `git commit`-> Record your changes in git
 * `git push` -> Send your changes to github
+* Open a pull request (PR) on github
 
 ## Python Variables
 
