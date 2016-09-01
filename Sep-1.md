@@ -1,5 +1,17 @@
 ## Announcements
 
+## Review
+
+* Shell Commands
+* VIM Commands
+* GIT Commands
+  * `git status`
+  * `git add`
+  * `git commit`
+  * `git push`
+  * `git help <command>`
+
+ 
 ## Python
 
 * Escape sequences (a reason you might use %r or %s)
