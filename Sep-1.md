@@ -7,6 +7,7 @@
 * GIT Commands
   * `git status`
   * `git add`
+  * `git add -i`
   * `git commit`
   * `git push`
   * `git help <command>`
