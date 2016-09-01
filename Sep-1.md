@@ -8,3 +8,4 @@
 * [LPTW 7 - More Printing](https://learnpythonthehardway.org/book/ex7.html)
 * [LPTW 8 - Printing, Printing](https://learnpythonthehardway.org/book/ex8.html)
 * [LPTW 9 - Printing, Printing, Printing](https://learnpythonthehardway.org/book/ex9.html)
+* [LPTW 10 - Escape Sequences](https://learnpythonthehardway.org/book/ex10.html)
