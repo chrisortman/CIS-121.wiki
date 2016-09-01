@@ -7,3 +7,4 @@
 * [LPTW 6 - Strings and Text](https://learnpythonthehardway.org/book/ex6.html)
 * [LPTW 7 - More Printing](https://learnpythonthehardway.org/book/ex7.html)
 * [LPTW 8 - Printing, Printing](https://learnpythonthehardway.org/book/ex8.html)
+* [LPTW 9 - Printing, Printing, Printing](https://learnpythonthehardway.org/book/ex9.html)
