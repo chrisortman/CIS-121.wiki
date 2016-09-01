@@ -5,7 +5,7 @@
 * Escape sequences (a reason you might use %r or %s)
   `I\nprint\non\nmultiple\nlines`
 
-* Triple quoted strings
+* Triple quoted strings (heredoc)
 
 ```
   """
