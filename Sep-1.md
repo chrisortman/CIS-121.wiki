@@ -2,6 +2,18 @@
 
 ## Python
 
+* Escape sequences (a reason you might use %r or %s)
+  `I\nprint\non\nmultiple\nlines`
+
+* Triple quoted strings
+  """
+  I am a
+  multi line
+  string
+  """
+  
+* Examining the type of a variable `type(5)`
+
 ##Homework
 
 * [LPTW 6 - Strings and Text](https://learnpythonthehardway.org/book/ex6.html)
