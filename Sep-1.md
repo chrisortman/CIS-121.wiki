@@ -7,11 +7,13 @@
 
 * Triple quoted strings
 
-`  """`
-  `I am a`
-  `multi line`
-  `string`
-  `"""`
+```
+  """
+  I am a
+  multi line
+  string
+  """
+```
   
 * Examining the type of a variable `type(5)`
 
