@@ -6,6 +6,7 @@
   `I\nprint\non\nmultiple\nlines`
 
 * Triple quoted strings
+
 `  """`
   `I am a`
   `multi line`
