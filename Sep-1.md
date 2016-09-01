@@ -16,6 +16,7 @@
 ```
   
 * Examining the type of a variable `type(5)`
+* Capturing user input. `input("Enter a number")` and `raw_input("Enter your name:")`
 
 ##Homework
 
