@@ -3,7 +3,7 @@
 ## Review
 
 * Shell Commands
-* VIM Commands
+* VIM Commands (what are my modes, how do I switch. What do I do when stuck?)
 * GIT Commands
   * `git status`
   * `git add`
