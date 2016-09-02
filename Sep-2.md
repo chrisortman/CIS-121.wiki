@@ -17,4 +17,6 @@
 * argv 
 ## Homework
 
-* [LPTW 13](https://learnpythonthehardway.org/book/ex13.html)
+* [LPTHW 11 - Input](https://learnpythonthehardway.org/book/ex11.html)
+* [LPTHW 12 - Input w Args](https://learnpythonthehardway.org/book/ex12.html)
+* [LPTHW 13 - ARGV](https://learnpythonthehardway.org/book/ex13.html)
