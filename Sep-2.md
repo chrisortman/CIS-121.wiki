@@ -56,3 +56,4 @@ Add some comments above each line explaining what it does.
 * [LPTHW 11 - Input](https://learnpythonthehardway.org/book/ex11.html)
 * [LPTHW 12 - Input w Args](https://learnpythonthehardway.org/book/ex12.html)
 * [LPTHW 13 - ARGV](https://learnpythonthehardway.org/book/ex13.html)
+* [LPTHW 14 - Prompting and Passing](https://learnpythonthehardway.org/book/ex14.html)
