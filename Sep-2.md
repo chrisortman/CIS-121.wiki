@@ -1,4 +1,4 @@
-## Announcements
+## News
 
 * Curse of the gifted 
 
