@@ -39,10 +39,20 @@ _add_ and _._ are arguments being passed to the *git* program
 
 _ex13.py_ _first_ _2nd_ and _3rd_ are arguments being passed to the *python* program
 
+* imports & modules; `import this`
 * _the_ argument variable _argv_
 * unpacking and destructuring
 
 ## Homework
+
+Comment out your _input_ statements in your program and instead get those values
+from `argv`
+
+This might be easier if you can move some of the lines around so that you are
+getting all your input in one spot. 
+
+Add some comments above each line explaining what it does.
+
 
 * [LPTHW 11 - Input](https://learnpythonthehardway.org/book/ex11.html)
 * [LPTHW 12 - Input w Args](https://learnpythonthehardway.org/book/ex12.html)
