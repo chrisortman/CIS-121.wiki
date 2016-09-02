@@ -31,7 +31,7 @@
 * Examining the type of a variable `type(5)`
 * Capturing user input. `input("Enter a number")` and `raw_input("Enter your name:")`
 * Modify your program to ask the user for your variables
-* argv [LPTW 13](https://learnpythonthehardway.org/book/ex13.html)
+
 
 ##Homework
 
