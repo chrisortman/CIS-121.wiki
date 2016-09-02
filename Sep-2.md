@@ -1,5 +1,8 @@
 ## Announcements
 
+* [Curse of the Gifted](http://old.lwn.net/2000/0824/a/esr-sharing.php3) [complete thread[(https://lkml.org/lkml/2000/8/25/171)
+* [Lots of things you could go learn about](http://blog.cleancoder.com/uncle-bob/2016/09/01/TheLurn.html)
+
 ## Review
 
 * Shell Commands
