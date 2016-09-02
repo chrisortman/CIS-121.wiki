@@ -14,7 +14,23 @@
 
 ## Python
 
-* argv 
+* (program) arguments
+
+`touch newfile.txt`
+
+_newfile.txt_ is an argument being passed to the *touch* program
+
+`git add .`
+
+_add_ and _._ are arguments being passed to the *git* program
+
+`python ex13.py first 2nd 3rd`
+
+_ex13.py_ _first_ _2nd_ and _3rd_ are arguments being passed to the *python* program
+
+* _the_ argument variable _argv_
+* unpacking and destructuring
+
 ## Homework
 
 * [LPTHW 11 - Input](https://learnpythonthehardway.org/book/ex11.html)
