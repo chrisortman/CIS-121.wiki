@@ -16,12 +16,10 @@
 * Shell Commands
 * VIM Commands (what are my modes, how do I switch. What do I do when stuck?)
 * GIT Commands
-  * `git status`
-  * `git add`
-  * `git add -i`
-  * `git commit`
-  * `git push`
-  * `git help <command>`
+* Python
+  * How do I display something to the user? How do I make some of the message _variable_
+  * How do I ask the user for input
+  * What's the difference between `input` and `raw_input`
 
 ## Python
 
