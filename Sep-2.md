@@ -40,7 +40,7 @@ _ex13.py_ _first_ _2nd_ and _3rd_ are arguments being passed to the *python* pro
 * imports & modules; `import this`
 * _the_ argument variable _argv_
 * unpacking and restructuring
-* _argv_ is only strings. Use `type()` to see it. You can convert a string to an int with `int("4")`
+* _argv_ is only strings. Use `type()` to see it. You can convert a string to an int with `int("4")` or to float with `float("4.0")`
 
 ## Homework
 
