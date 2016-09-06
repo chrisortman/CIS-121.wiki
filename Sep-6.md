@@ -1,6 +1,7 @@
 ## News
 
 * [Project Playground](http://daily-iowan.com/2016/09/02/city-of-art-pushes/)
+* [Techcorridor](http://techcorridor.io/)
 
 ## Review
 
