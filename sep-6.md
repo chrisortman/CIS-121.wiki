@@ -26,3 +26,7 @@ This might be easier if you can move some of the lines around so that you are
 getting all your input in one spot. 
 
 Add some comments above each line explaining what it does.
+
+* [LPTHW 15 - Reading Files](https://learnpythonthehardway.org/book/ex15.html)
+* [LPTHW 16 - Reading and Writing Files](https://learnpythonthehardway.org/book/ex16.html)
+* [LPTHW 17 - More Files](https://learnpythonthehardway.org/book/ex16.html)
