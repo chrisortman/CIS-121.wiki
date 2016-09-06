@@ -18,11 +18,11 @@ Welcome to the CIS-121 wiki!
 
 [[Sep 2|sep-2]]
 
-Sep 6
+[[Sep 6|sep-6]]
 
-Sep 8
+[[Sep 8|sep-8]]
 
-Sep 9
+[[Sep 9|sep-9]]
 
 Sep 13
 
