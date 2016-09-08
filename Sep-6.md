@@ -17,15 +17,7 @@
 
 * unpacking and destructuring
 * _argv_ is only strings. Use `type()` to see it. You can convert a string to an int with `int("4")` or to float with `float("4.0")`
-* Use `open` to open a file. Absolute and relative paths.
-* . (dot) syntax to ask file to do things
-  * close
-  * read
-  * readline
-  * truncate
-  * write('stuff')
-* exists - Check if file exists
-* len - length of file in bytes
+
 
 ## Homework
 
