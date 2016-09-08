@@ -69,5 +69,14 @@ say_hi_to("BOB")
 
 ## Homework
 
+Wrap your existing program in a function.
+
+If your program was calculating the birth year, after you had gotten birth year from argv I want you to pass that in to a function to do the work for you similar to
+
+```python
+def calc_age(birth_year):
+    print "You are %d years old" % (2016 - birth_year)
+```
+
 * [LPTHW 18 - Functions](https://learnpythonthehardway.org/book/ex18.html)
 * [LPTHW 19 - Functions and Variables](https://learnpythonthehardway.org/book/ex19.html)
