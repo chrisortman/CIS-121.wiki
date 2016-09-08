@@ -22,6 +22,17 @@ If variables are boxes, then functions are fences.
 
 _set is different from read_
 
+### Files
+
+* Use `open` to open a file. Absolute and relative paths.
+* . (dot) syntax to ask file to do things
+  * close
+  * read
+  * readline
+  * truncate
+  * write('stuff')
+* exists - Check if file exists
+* len - length of file in bytes
 
 ## Homework
 
