@@ -1,0 +1,29 @@
+## News
+
+* New iPhone 7
+* 
+
+## Review
+
+* Shell Commands
+* VIM Commands
+  - How do I get out of insert mode?
+  - How do I save and quit?
+* GIT Commands
+
+
+## Python
+
+### Functions
+
+Allow us to _name_ a piece of code and call it multiple times with varying input
+
+If variables are boxes, then functions are fences.
+
+_set is different from read_
+
+
+## Homework
+
+*[LPTHW 18 - Functions](https://learnpythonthehardway.org/book/ex18.html)
+*[LPTHW 19 - Functions and Variables](https://learnpythonthehardway.org/book/ex19.html)
