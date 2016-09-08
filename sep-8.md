@@ -20,10 +20,37 @@ pydoc
 
 Allow us to _name_ a piece of code and call it multiple times with varying input
 
+This allows us to break larger problems down into more solvable problems
+
+We have already seen some functions. `print`, `type`, `int`, `round`
+
 If variables are boxes, then functions are fences.
 
 _set is different from read_
 
+```python
+# declare a variable named <name> that holds the string value "Chris"
+name = "Chris"
+
+#declare a variable named day that holds the int value 8
+day = 8
+
+# call the function print with the string argument "Hello World"
+print "Hello World"
+
+# define a new function named say_hi that takes no arguments
+# and prints the value in the <name> 
+def say_hi():
+    print "HI %s" % name
+
+# define a new function named say_hi_to that takes one
+# argument named <name> and prints the value in <name>
+def say_hi_to(name):
+    print "Hello there %s" % name
+
+say_hi()
+say_hi_to("BOB")
+```
 ### Files
 
 * Use `open` to open a file. Absolute and relative paths.
