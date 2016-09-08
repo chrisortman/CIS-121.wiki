@@ -38,5 +38,5 @@ _set is different from read_
 
 ## Homework
 
-*[LPTHW 18 - Functions](https://learnpythonthehardway.org/book/ex18.html)
-*[LPTHW 19 - Functions and Variables](https://learnpythonthehardway.org/book/ex19.html)
+* [LPTHW 18 - Functions](https://learnpythonthehardway.org/book/ex18.html)
+* [LPTHW 19 - Functions and Variables](https://learnpythonthehardway.org/book/ex19.html)
