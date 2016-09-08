@@ -14,6 +14,8 @@
 
 ## Python
 
+pydoc
+
 ### Functions
 
 Allow us to _name_ a piece of code and call it multiple times with varying input
