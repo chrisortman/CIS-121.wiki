@@ -26,6 +26,10 @@ We have already seen some functions. `print`, `type`, `int`, `round`
 
 If variables are boxes, then functions are fences.
 
+The code isn't _run_ and the fence isn't built until the function is _called_
+
+We _call_ a function by saying it's name and giving it arguments
+
 _set is different from read_
 
 ```python
