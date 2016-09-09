@@ -59,5 +59,7 @@ And have it print the correct output
 We haven't talked at all yet about how you (and the string object) have all the tools
 you need to do this. **hint pydoc string**
 
+### Exercises
+
 * [LPTHW 21 - Functions can return](https://learnpythonthehardway.org/book/ex21.html)
 
