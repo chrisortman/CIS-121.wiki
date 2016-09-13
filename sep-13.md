@@ -9,7 +9,7 @@
   - How do I get out of insert mode?
   - How do I save and quit?
 * Python
-  - How do I found out what _type_ someting is?
+  - How do I found out what _type_ something is?
   - How do I run a python program from the command line?
   - Why do I type `quit()` instead of `quit` in the Python REPL
 
