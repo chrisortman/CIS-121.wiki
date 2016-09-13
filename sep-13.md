@@ -70,6 +70,7 @@ else:
   print "You have a %s" % type(x)
 ```
 
+[Truthiness](https://www.udacity.com/wiki/cs258/truthiness-in-python)
 ## Homework
 
 * [LPTHW 26 - Test](https://learnpythonthehardway.org/book/ex26.html)
