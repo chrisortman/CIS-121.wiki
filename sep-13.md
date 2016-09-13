@@ -1,5 +1,6 @@
 ## News
 
+* How to check assignment 06
 
 ## Review
 
@@ -41,7 +42,7 @@ if x > 5 or foo():
   print "BART" #bart
   if x % 2 == 0:
     print "LISA"
-elif x < 0 and bar():
+elif not (x < 0 and bar()):
   print "MAGGIE"
 else:
   print "SNOWBALL"
@@ -52,7 +53,22 @@ Assume min and max of -10/10
 
 * What will -6 print?
 * How can I print _BART_ and _LISA_
-* How can I print _HOMER  _MARGE_ _MAGGIE_
+* How can I print _HOMER  _MAGGIE_
+* Can I ever print _HOMER_ _MARGE_ _MAGGIE_
+
+We can also do some checks with the `is` operator
+
+```python
+x = input("Enter something")
+if type(x) is int:
+  print "It's a number"
+elif type(x) is str:
+  print "It's a string"
+elif x is None:
+  print "None is the empty value and that's what you have"
+else:
+  print "You have a %s" % type(x)
+```
 
 ## Homework
 
