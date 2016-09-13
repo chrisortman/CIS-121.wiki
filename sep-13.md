@@ -74,4 +74,9 @@ else:
 ## Homework
 
 * [LPTHW 26 - Test](https://learnpythonthehardway.org/book/ex26.html)
+* [LPTHW 27](https://learnpythonthehardway.org/book/ex27.html)
+* [LPTHW 28](https://learnpythonthehardway.org/book/ex28.html)
+* [LPTHW 29](https://learnpythonthehardway.org/book/ex29.html)
+* [LPTHW 30](https://learnpythonthehardway.org/book/ex30.html)
+* [LPTHW 31](https://learnpythonthehardway.org/book/ex31.html)
 
