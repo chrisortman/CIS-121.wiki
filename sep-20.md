@@ -2,7 +2,7 @@
 
 * [Feds to audit self driving cars](http://www.detroitnews.com/story/business/autos/2016/09/19/feds-announce-unprecedented-autonomous-vehicle-guidelines/90716884/)
 * Save money on car insurance
-* Please complete kirkwood [survey]((http://tinyurl.com/jdr6g5l))
+* Please complete kirkwood [survey]((http://tinyurl.com/jdr6g5l)
 
 ## Review
 
