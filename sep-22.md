@@ -1,7 +1,7 @@
 ## News
 
 * Please review comments on pull requests
-* Internship opportunities are available
+* Internship opportunities are available. Summer portal opens in February, applications are due March 31st. 45 - 90 hours; CCA and Solon 60 hours www.workplace-learning.org. Rochelle Sowers
 * [Beating cancer](http://www.telegraph.co.uk/science/2016/09/20/microsoft-will-solve-cancer-within-10-years-by-reprogramming-dis/)
 
 ## Quiz
