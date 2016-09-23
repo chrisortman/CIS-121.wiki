@@ -1,6 +1,9 @@
 ## News
 
 * https://pages.gofundme.com/gfmscholarship_1/?pc=gfmscholar
+* http://www.forbes.com/sites/kaviguppta/2016/09/22/basic-income-might-be-the-answer-to-societys-productivity-crisis/#3eb0089e76ca 
+
+_Note_: I'm not saying I agree or disagree with basic income, just that I found this article interesting and that it is worth thinking about in your own mind what you think of such things.
 
 ## Python
 
