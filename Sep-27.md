@@ -95,6 +95,27 @@ class Person(object):
   * Substitution principle
   * Work in small steps 
 
+```
+<variable> = <constant_number>
+<variable> = <literal string>
+<variable> = <any expression>
+
+if <boolean>:
+    #code
+elsif: <boolean>:
+    #code
+else:
+
+for <variable> in <list>:
+    #code
+
+def <function_name>(<arg1>,<arg2>,<arg3>):
+    #code
+    return <expression>
+
+<function_name>(<expression>,<expression>,<expression>)
+```
+
 ## Homework
 
 Work through these and try to understand them, we will discuss them next class
