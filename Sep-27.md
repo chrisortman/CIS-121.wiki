@@ -94,4 +94,10 @@ class Person(object):
   * Use your REPL
   * Substitution principle
   * Work in small steps 
+
 ## Homework
+
+Work through these and try to understand them, we will discuss them next class
+
+* [Review LPTHW 41](https://learnpythonthehardway.org/book/ex41.html)
+* [LPTHW 42](https://learnpythonthehardway.org/book/ex42.html)
