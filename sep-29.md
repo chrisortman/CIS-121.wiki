@@ -4,7 +4,7 @@
 * Origin of `object` https://docs.python.org/release/2.2.3/whatsnew/sect-rellinks.html
 * [Learning through goals](http://notes.willcrichton.net/learning-through-goals-in-computer-science/)
 
-
+[Cloud 9 desktop plugin](https://github.com/shadowcodex/c9.ide.desktop) Needed if we're going to try pygame at some point
 ## Review
 
 [[See Sept 27|sep-27]]
@@ -44,4 +44,3 @@ Skim the files, read a few
 
 Begin to think about a piece of technology that is missing
 from your life
-
