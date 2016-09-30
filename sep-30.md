@@ -11,3 +11,13 @@ Often times there is a good chance that if you have a function and you think it 
 ## PIP
 
 Let's here about the pip modules you found
+
+## Homework
+
+Work on coming up with a project idea. If you are stumped emaili me. 
+
+What you need is either a short 3-4 sentences explaining what you want
+
+[LPTHW 43](https://learnpythonthehardway.org/book/ex43.html)
+
+LPTHW 43 has a game. See if you can get it typed in and make it work. Can you understand how it works? Can you draw a picture of which classes talk to which other classes?
