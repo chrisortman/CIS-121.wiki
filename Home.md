@@ -14,15 +14,15 @@ Welcome to the CIS-121 wiki!
 
 [[Aug 30|aug-30]]
 
-[[Sep 1|sep-1]]
+[[Sep 1|sep-01]]
 
-[[Sep 2|sep-2]]
+[[Sep 2|sep-02]]
 
-[[Sep 6|sep-6]]
+[[Sep 6|sep-06]]
 
-[[Sep 8|sep-8]]
+[[Sep 8|sep-08]]
 
-[[Sep 9|sep-9]]
+[[Sep 9|sep-09]]
 
 [[Sep 13|sep-13]]
 
@@ -42,9 +42,9 @@ Welcome to the CIS-121 wiki!
 
 [[Sep 30|sep-30]]
 
-Oct 4
+[[Oct 4|oct-04]]
 
-Oct 6
+[[Oct 6|oct-06]]
 
 Oct 7
 

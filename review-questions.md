@@ -1,0 +1,86 @@
+# Review Questions
+
+
+#### 1
+
+```python
+range(10,0,-1)
+```
+
+#### 2
+
+```python
+name = "Bob"
+print "Good morning %s" % name
+```
+
+#### 3
+```python
+print x % 3 == 0
+```
+
+#### 4
+```python
+x = [1,5,7,9]
+x[1]
+```
+
+#### 5
+```python
+x = ("A",1,True)
+```
+
+#### 6
+```python
+type("Bob")
+```
+
+#### 7
+```python
+script,x,y = argv
+```
+
+#### 8
+```python
+if True:
+  print "Hello"
+else:
+  print "World"
+```
+
+#### 9
+```python
+for x in [1,3,5]:
+  print x
+```
+
+#### 10
+```python
+while x < 5:
+  print x
+  x = x + 1
+```
+
+#### 11
+```python
+x = {'name' : 'Bob'}
+print x['name']
+print x['Bob']
+```
+
+#### 12
+```python
+def say_hi():
+  print "HI"
+```
+
+#### 13
+```python
+class Person(object):
+  pass
+```
+
+#### 14
+```python
+"hello".upper()
+```
