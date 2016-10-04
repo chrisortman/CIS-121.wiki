@@ -18,10 +18,9 @@ Review project plans **You will need to pick a name by next class**
 
 ## Homework
 
-[[Mid-term assignment|assignments]]
+[[Mid-term assignment|assignments#mid-term-assignment-due-oct-14]]
 
 Pick a name for your project
-
 
 
 
