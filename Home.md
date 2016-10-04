@@ -8,45 +8,45 @@ Welcome to the CIS-121 wiki!
 
 [[Assignments|assignments]]
 
-[[Aug 23|classes/aug-23]]
+[[Aug 23|aug-23]]
 
-[[Aug 25|classes/aug-25]]
+[[Aug 25|aug-25]]
 
-[[Aug 26|classes/aug-26]]
+[[Aug 26|aug-26]]
 
-[[Aug 30|classes/aug-30]]
+[[Aug 30|aug-30]]
 
-[[Sep 1|classes/sep-01]]
+[[Sep 1|sep-01]]
 
-[[Sep 2|classes/sep-02]]
+[[Sep 2|sep-02]]
 
-[[Sep 6|classes/sep-06]]
+[[Sep 6|sep-06]]
 
-[[Sep 8|classes/sep-08]]
+[[Sep 8|sep-08]]
 
-[[Sep 9|classes/sep-09]]
+[[Sep 9|sep-09]]
 
-[[Sep 13|classes/sep-13]]
+[[Sep 13|sep-13]]
 
-[[Sep 15|classes/sep-15]]
+[[Sep 15|sep-15]]
 
-[[Sep 16|classes/sep-16]]
+[[Sep 16|sep-16]]
 
-[[Sep 20|classes/sep-20]]
+[[Sep 20|sep-20]]
 
-[[Sep 22|classes/sep-22]]
+[[Sep 22|sep-22]]
 
-[[Sep 23|classes/sep-23]]
+[[Sep 23|sep-23]]
 
-[[Sep 27|classes/sep-27]]
+[[Sep 27|sep-27]]
 
-[[Sep 29|classes/sep-29]]
+[[Sep 29|sep-29]]
 
-[[Sep 30|classes/sep-30]]
+[[Sep 30|sep-30]]
 
-[[Oct 4|classes/oct-04]]
+[[Oct 4|oct-04]]
 
-[[Oct 6|classes/oct-06]]
+[[Oct 6|oct-06]]
 
 Oct 7
 
