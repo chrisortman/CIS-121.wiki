@@ -3,7 +3,8 @@
 * Eric Neuhaus of UI and Virtually Competent LLC will be visiting on Oct 18th to talk about making games and Construct2
 * October 18th is midterms
 * There are cookies in the back if you want a morning snack
-
+* ZOMG For real you can find your sleep animal too!! http://thepowerofwhenquiz.com/
+ 
 ## Review
 
 [[Questions|review-questions]]
