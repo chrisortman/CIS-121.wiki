@@ -6,6 +6,8 @@ Welcome to the CIS-121 wiki!
 * http://learnpythonthehardway.org/book
 * https://c9.io
 
+[[Assignments|assignments]]
+
 [[Aug 23|classes/aug-23]]
 
 [[Aug 25|classes/aug-25]]

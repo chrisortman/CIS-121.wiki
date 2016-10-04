@@ -30,34 +30,7 @@ functions by returning it.
 
 ### Assignment 6
 
-Make a new file in your k folder called _assignment06.py_
-
-In this file define a function called _prancercise_
-
-The function should take 2 arguments (you can assume they are strings),
-One argument is a string to transform, the other is a surround character. 
-
-The function needs to transform the string by changing underscores to spaces and
-converting all the letters to uppercase and surrounding it with surround 10 times.
-
-For example
-
-```python
-transformed = prancercise("say_hi_to","-")
-print transformed
->>> ----------SAY HI TO----------
-```
-
-I want to be able to run this program from the command line. So I should be able to type
-
-```
-python assignment06.py say_hi_to "-"
-```
-
-And have it print the correct output
-
-We haven't talked at all yet about how you (and the string object) have all the tools
-you need to do this. **hint pydoc string**
+[[Assignment 6|assignments]]
 
 ### Exercises
 
