@@ -2,6 +2,7 @@
 
 * Eric Neuhaus of UI and Virtually Competent LLC will be visiting on Oct 18th to talk about making games and Construct2
 * October 18th is midterms
+* There are cookies in the back if you want a morning snack
 
 ## Review
 
