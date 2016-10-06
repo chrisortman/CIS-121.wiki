@@ -1,5 +1,7 @@
 ## News
 
+![Stem Event Dec 16th](https://raw.githubusercontent.com/wiki/chrisortman/CIS-121/images/image001.jpg)
+
 ## Review
 
 [[Questions|review-questions]]
