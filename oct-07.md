@@ -2,6 +2,7 @@
 
 * [A protocol for dying, Peter Hintjens](https://changelog.com/205/)
 * No payments for 1 year
+* A good resource for sharpening python skills - https://www.sololearn.com/Course/Python/
 
 ## Python
 
@@ -22,4 +23,3 @@ So for a mileage tracker I might think about the data they need to enter. Do I n
 Once I have some vague ideas, I need to get them out of my head, so I start with paper.
 
 Now you all do the same, or work on mid-term assignment
-
