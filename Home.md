@@ -48,7 +48,7 @@ Welcome to the CIS-121 wiki!
 
 [[Oct 6|oct-06]]
 
-Oct 7
+[[Oct 7|oct-07]]
 
 Oct 11
 
