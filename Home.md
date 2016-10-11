@@ -50,7 +50,7 @@ Welcome to the CIS-121 wiki!
 
 [[Oct 7|oct-07]]
 
-Oct 11
+[[Oct 11|oct-11]]
 
 Oct 13
 
