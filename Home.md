@@ -52,9 +52,9 @@ Welcome to the CIS-121 wiki!
 
 [[Oct 11|oct-11]]
 
-Oct 13
+[[Oct 13|oct-13]]
 
-Oct 14
+[[Oct 14|oct-14]]
 
 Oct 18 ( Mid-term )
 
