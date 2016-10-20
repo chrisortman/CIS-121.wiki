@@ -13,4 +13,6 @@ How a web server works
   * But there's no reason you can't have your program generate the same string you get from reading the file
   * And if your program is generating the string it can get smart about it  (duplicate header & footer )
 
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element
+
 Django Tutorial
