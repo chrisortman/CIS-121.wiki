@@ -16,3 +16,7 @@ How a web server works
 https://developer.mozilla.org/en-US/docs/Web/HTML/Element
 
 Django Tutorial
+
+Tutorial 1
+
+https://docs.djangoproject.com/en/1.10/intro/tutorial01/
