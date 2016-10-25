@@ -5,7 +5,7 @@ Welcome to the CIS-121 wiki!
 * https://stackoverflow.com
 * http://learnpythonthehardway.org/book
 * https://c9.io
-* https://docs.djangoproject.com/en/1.10/intro/tutorial01/
+* https://docs.djangoproject.com/en/1.9/intro/tutorial01/
 
 [[Assignments|assignments]]
 
