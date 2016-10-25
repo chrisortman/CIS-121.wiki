@@ -17,6 +17,9 @@ https://medium.com/@scobleizer/im-inside-tim-cook-s-head-but-i-really-wonder-wha
 
 https://www.facebook.com/notes/kent-beck/mastering-programming/1184427814923414
 
+### How we learn
+
+https://www.reddit.com/r/GetMotivated/comments/5950tm/text_i_just_finished_the_online_coursera_course/
 
 ## Python
 
