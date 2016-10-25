@@ -17,3 +17,7 @@ https://medium.com/@scobleizer/im-inside-tim-cook-s-head-but-i-really-wonder-wha
 
 https://www.facebook.com/notes/kent-beck/mastering-programming/1184427814923414
 
+
+## Python
+
+https://docs.djangoproject.com/en/1.9/intro/tutorial02/
