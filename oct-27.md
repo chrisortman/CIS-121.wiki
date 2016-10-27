@@ -1,10 +1,10 @@
 ## News
 
-#### The Python Challenge
+#### The Python Challenge (thanks Zac)
 
 http://www.pythonchallenge.com/index.php
 
-#### Python Standard Library
+#### Python Standard Library (thanks Parker)
 
 http://www.techworm.net/2016/10/learn-entire-python-language-single-image.html#top
 
