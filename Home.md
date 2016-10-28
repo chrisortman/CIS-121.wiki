@@ -72,7 +72,7 @@ Oct 18 ( Mid-term )
 
 [[Oct 27|oct-27]]
 
-Oct 28
+[[Oct 28|oct-28]]
 
 Nov 1
 
