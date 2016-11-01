@@ -4,6 +4,6 @@
 
 Review
 
-* Python structures
+* [[Review Questions|review-questions]]
 * Django routing
 * HTML
