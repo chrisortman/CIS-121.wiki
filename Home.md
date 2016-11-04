@@ -78,7 +78,7 @@ Oct 18 ( Mid-term )
 
 [[Nov 3|nov-03]]
 
-Nov 4
+[[Nov 4|nov-04]]
 
 Nov 8
 
