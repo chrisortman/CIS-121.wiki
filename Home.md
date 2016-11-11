@@ -7,8 +7,10 @@ Welcome to the CIS-121 wiki!
 * https://c9.io
 * https://docs.djangoproject.com/en/1.9/intro/tutorial01/
 
+--
 
-[[Projects|projects]]
+* [[Projects|projects]]
+* [[Django|django]]
 
 #AHHHH
 
