@@ -86,15 +86,15 @@ Nov 8
 
 [[Nov 10|nov-10]]
 
-Nov 11
+[[Nov 11|nov-11]]
 
-Nov 15
+[[Nov 15|nov-15]]
 
-Nov 17
+[[Nov 17|nov-17]]
 
-Nov 18
+[[Nov 18|nov-18]]
 
-Nov 29
+[[Nov 29|nov-29]]
 
 Dec 1
 
