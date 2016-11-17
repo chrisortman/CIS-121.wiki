@@ -1,6 +1,7 @@
 ## News
 
 * Facebook news controversy
+* Final Exam Prep
 
 ## Class
 
