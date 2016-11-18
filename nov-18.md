@@ -9,7 +9,7 @@ _The 4 Hour Chef - Tim Ferriss_
 
 * Code for a text adventure - http://blog.trinket.io/python-text-adventure/
 * Visualizing neural networks - http://experiments.mostafa.io/public/ffbpann/ (Mustafa Abdelraouf UofI) , http://cs.stanford.edu/people/karpathy/convnetjs/ ( Andrej Karpathy Stanford)
-
+* Deep learning approach to colorizing images - https://github.com/cameronfabbri/Colorful-Image-Colorization
 
 
 ## Class
