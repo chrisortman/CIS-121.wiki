@@ -96,7 +96,7 @@ Nov 8
 
 [[Nov 29|nov-29]]
 
-Dec 1
+[[Dec 1|dec-01]]
 
 Dec 2
 
