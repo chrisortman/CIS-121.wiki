@@ -7,4 +7,4 @@
 
 Testing in python
 
-https://docs.djangoproject.com/en/1.10/intro/tutorial05/
+https://docs.djangoproject.com/en/1.9/intro/tutorial05/
