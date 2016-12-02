@@ -34,10 +34,13 @@ for ( var i=0; i<nums.length; i++ ) {
 ```
 def say_hi(arg):
     pass
+
+say_hi("Tommy")
 ```
 
 ```
 function sayHi(arg) {
 
 }
+sayHi("Tommy");
 ```
