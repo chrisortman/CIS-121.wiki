@@ -29,3 +29,15 @@ for ( var i=0; i<nums.length; i++ ) {
        console.log("even");
     }
 });
+```
+
+```
+def say_hi(arg):
+    pass
+```
+
+```
+function sayHi(arg) {
+
+}
+```
