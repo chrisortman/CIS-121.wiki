@@ -19,7 +19,7 @@ for i in [1,2,3]:
 ```
 var nums = [1,2,3];
 for ( var i=0; i<nums.length; i++ ) {
-    if ( i % 2 === 0 ) {
+    if ( nums[i] % 2 === 0 ) {
        console.log("even");
     }
 }
