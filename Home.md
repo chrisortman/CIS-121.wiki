@@ -100,7 +100,7 @@ Nov 8
 
 [[Dec 2|dec-02]]
 
-Dec 6
+[[Dec 6|dec-06]]
 
 Dec 8
 
