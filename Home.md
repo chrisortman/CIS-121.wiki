@@ -102,10 +102,10 @@ Nov 8
 
 [[Dec 6|dec-06]]
 
-Dec 8
+[[Dec 8|dec-08]]
 
-Dec 9 (Finals)
+[[Dec 9 (Finals)|dec-09]]
 
-Dec 13 (Finals)
+[[Dec 13 (Finals)|dec-13]]
 
 Dec 15 (Finals)
